@@ -26,7 +26,7 @@ sequenceDiagram
     B->>S: GET /auth/sign-in?returnTo=/invoices
     S->>Q: 302 /v1/oauth/authorize (code, PKCE S256, state, nonce)
     Q->>S: 302 /auth/callback?code&state&iss
-    S->>Q: POST /v1/oauth/token-code (code, code_verifier)
+    S->>Q: POST /v1/oauth/token (code, code_verifier)
     S->>B: 302 /invoices, Set-Cookie: session (HttpOnly, encrypted)
     B->>S: GET /auth/session (X-Qeet-ID-Request: 1)
     S->>B: 200 { "session": { … } }
