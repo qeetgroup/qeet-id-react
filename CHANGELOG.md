@@ -6,7 +6,7 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-## [0.2.0] — 2026-11-21
+## [0.2.0] — 2026-12-17
 
 Released with `@qeet-id/node`, `@qeet-id/nextjs` and `@qeet-id/tanstack` 0.2.0, which follow the Qeet ID
 API's rename of tenant to organization. The browser API and the session contract's JSON are unchanged.
